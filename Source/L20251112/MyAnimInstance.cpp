@@ -4,6 +4,7 @@
 #include "MyAnimInstance.h"
 #include "Gameframework/Character.h"
 #include "GameFramework/CharacterMovementComponent.h"
+#include "MyCharacter.h"
 
 void UMyAnimInstance::NativeUpdateAnimation(float DeltaSeconds)
 {
@@ -13,5 +14,11 @@ void UMyAnimInstance::NativeUpdateAnimation(float DeltaSeconds)
 	if (Character)
 	{
 		GroundSpeed = Character->GetCharacterMovement()->Velocity.Size2D();
+	}
+
+	AMyCharacter* MyCharacter = Cast<AMyCharacter>(TryGetPawnOwner());
+	if (MyCharacter)
+	{
+		bShift = MyCharacter->bShift;
 	}
 }

@@ -26,6 +26,8 @@ AMyCharacter::AMyCharacter()
 	GetMesh()->SetRelativeRotation(FRotator(0, -90.f, 0));
 
 	GetCharacterMovement()->MaxWalkSpeed = 300.f;
+
+	bShift = false;
 }
 
 // Called when the game starts or when spawned

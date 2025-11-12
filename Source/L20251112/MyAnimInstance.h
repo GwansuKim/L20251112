@@ -22,5 +22,5 @@ public:
 	float GroundSpeed = 0.f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = Anim)
-	bool bShift = false;
+	uint8 bShift : 1;
 };

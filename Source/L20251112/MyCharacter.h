@@ -35,7 +35,7 @@ protected:
 
 public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = Anim)
-	bool bShift = false;
+	uint8 bShift : 1;
 
 	FORCEINLINE class USpringArmComponent* GetSpringArm() const
 	{
